@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+python-multipart
+python-dotenv
+pydantic
+pydantic-settings
+rembg
+ultralytics
+opencv-python-headless
+scikit-learn
+numpy
+pillow
+aiofiles
+requests

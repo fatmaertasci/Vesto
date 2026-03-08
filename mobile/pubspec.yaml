@@ -1,0 +1,30 @@
+name: vesto
+description: AI Wardrobe Assistant mobile application.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.8
+  
+  # Networking
+  http: ^1.1.0
+  http_parser: ^4.0.2
+  
+  # Utilities
+  image_picker: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
